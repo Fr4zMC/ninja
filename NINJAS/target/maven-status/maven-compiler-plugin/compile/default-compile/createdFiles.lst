@@ -1,0 +1,5 @@
+model\Ninja.class
+model\Mission.class
+model\RangoMission.class
+service\Aldea.class
+com\mycompany\ninjas\NINJAS.class
